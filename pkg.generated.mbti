@@ -1,0 +1,64 @@
+// Generated file, DON'T EDIT IT
+package "username/magloop"
+
+import {
+  "moonbitlang/core/debug",
+}
+
+// Values
+pub fn am_to_emu_cm3(Double) -> Double
+
+pub fn am_to_oe(Double) -> Double
+
+pub fn branches(Array[Point]) -> Branches
+
+pub fn emu_cm3_to_am(Double) -> Double
+
+pub fn gauss_to_tesla(Double) -> Double
+
+pub fn metrics(Array[Point]) -> Metrics
+
+pub fn oe_to_am(Double) -> Double
+
+pub fn oe_to_tesla_vacuum(Double) -> Double
+
+pub fn parse(String) -> Array[Point]
+
+pub fn parse_number(String) -> Double?
+
+pub fn report_csv(Metrics, String, String) -> String
+
+pub fn report_json(Metrics, String, String) -> String
+
+pub fn smooth(Array[Point], Int32) -> Array[Point]
+
+// Errors
+
+// Types and methods
+#derive(@debug.Debug)
+pub(all) struct Branches {
+  ascending : Array[Point]
+  descending : Array[Point]
+}
+
+#derive(@debug.Debug)
+pub(all) struct Metrics {
+  mr : Double
+  hc : Double
+  ms : Double
+  squareness : Double
+  area : Double
+  h_max : Double
+  m_max : Double
+  count : Int32
+}
+
+#derive(Eq, @debug.Debug)
+pub(all) struct Point {
+  h : Double
+  m : Double
+}
+
+// Type aliases
+
+// Traits
