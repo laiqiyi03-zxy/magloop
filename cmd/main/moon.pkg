@@ -1,0 +1,6 @@
+import {
+  "laiqiyi03-zxy/magloop",
+  "moonbitlang/core/math",
+}
+
+pkgtype(kind: "executable")
